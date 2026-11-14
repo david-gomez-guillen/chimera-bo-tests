@@ -1,0 +1,7 @@
+# The results of the standalone CHIMERA-BO, and what R and Python leave behind
+chimera-bo/results/
+__pycache__/
+*.pyc
+.Rhistory
+.RData
+.Rproj.user/
